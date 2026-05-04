@@ -17,63 +17,27 @@
 }
 html{scroll-behavior:smooth}
 body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
-
-.top-bar{
-  background:linear-gradient(135deg,#1e2536 0%,#162033 100%);
-  border-bottom:1px solid var(--border);padding:16px 24px;
-  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
-  position:sticky;top:0;z-index:90;
-}
+.top-bar{background:linear-gradient(135deg,#1e2536,#162033);border-bottom:1px solid var(--border);padding:16px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;position:sticky;top:0;z-index:90}
 .brand{display:flex;align-items:center;gap:10px}
-.brand-icon{
-  width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;
-  background:linear-gradient(135deg,var(--cyan),var(--purple));
-  font-family:'JetBrains Mono',monospace;font-weight:700;font-size:15px;color:#0f172a;
-}
+.brand-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--cyan),var(--purple));font-family:'JetBrains Mono',monospace;font-weight:700;font-size:15px;color:#0f172a}
 .brand h1{font-size:17px;font-weight:800;letter-spacing:-.3px}
 .brand h1 em{font-style:normal;color:var(--cyan)}
-.score-pill{
-  display:flex;align-items:center;gap:8px;background:var(--card2);
-  border:1px solid var(--border);border-radius:99px;padding:6px 16px;
-}
+.score-pill{display:flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--border);border-radius:99px;padding:6px 16px}
 .score-bar{width:100px;height:7px;background:#1e293b;border-radius:99px;overflow:hidden}
 .score-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--cyan),var(--green));transition:width .5s}
 .score-label{font-size:12px;font-weight:700;color:var(--dim);white-space:nowrap}
-
-.tabs{
-  display:flex;gap:2px;padding:6px 24px;background:var(--card);
-  border-bottom:1px solid var(--border);overflow-x:auto;
-}
-.tab{
-  padding:10px 18px;border-radius:8px;font-size:13px;font-weight:700;
-  cursor:pointer;background:transparent;border:none;color:var(--dim);
-  white-space:nowrap;transition:.2s;
-}
+.tabs{display:flex;gap:2px;padding:6px 24px;background:var(--card);border-bottom:1px solid var(--border);overflow-x:auto}
+.tab{padding:10px 18px;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;background:transparent;border:none;color:var(--dim);white-space:nowrap;transition:.2s}
 .tab:hover{background:var(--card2);color:var(--text)}
 .tab.on{background:linear-gradient(135deg,var(--cyan),var(--purple));color:#0f172a}
-
 main{max-width:860px;margin:0 auto;padding:20px 20px 80px}
-
-.sec-head{
-  margin:28px 0 14px;padding:12px 16px;border-radius:10px;
-  background:var(--card);border-left:4px solid var(--cyan);
-}
+.sec-head{margin:28px 0 14px;padding:12px 16px;border-radius:10px;background:var(--card);border-left:4px solid var(--cyan)}
 .sec-head h2{font-size:14px;font-weight:800;color:var(--cyan);letter-spacing:.5px;text-transform:uppercase}
-
-.qc{
-  background:var(--card);border:1px solid var(--border);border-radius:12px;
-  margin-bottom:12px;overflow:hidden;transition:border-color .3s;
-}
-.qc.ok{border-color:var(--green)} .qc.no{border-color:var(--red)}
-.qc-top{
-  display:flex;align-items:center;padding:12px 16px;cursor:pointer;gap:8px;
-  user-select:none;
-}
+.qc{background:var(--card);border:1px solid var(--border);border-radius:12px;margin-bottom:12px;overflow:hidden;transition:border-color .3s}
+.qc.ok{border-color:var(--green)}.qc.no{border-color:var(--red)}
+.qc-top{display:flex;align-items:center;padding:12px 16px;cursor:pointer;gap:8px;user-select:none}
 .qc-top:hover{background:var(--card2)}
-.pill{
-  font-size:10px;font-weight:800;padding:3px 10px;border-radius:99px;
-  text-transform:uppercase;letter-spacing:.4px;flex-shrink:0;
-}
+.pill{font-size:10px;font-weight:800;padding:3px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.4px;flex-shrink:0}
 .pill-predict{background:rgba(6,182,212,.15);color:var(--cyan)}
 .pill-complete{background:rgba(167,139,250,.15);color:var(--purple)}
 .pill-modify{background:rgba(52,211,153,.15);color:var(--green)}
@@ -86,50 +50,24 @@ main{max-width:860px;margin:0 auto;padding:20px 20px 80px}
 .qc.open .qc-chev{transform:rotate(180deg)}
 .qc-body{display:none;padding:0 16px 16px}
 .qc.open .qc-body{display:block}
-
-.codeblk{
-  background:var(--code-bg);border:1px solid #1e293b;border-radius:8px;
-  padding:14px;font-family:'JetBrains Mono',monospace;font-size:12.5px;
-  line-height:1.7;overflow-x:auto;white-space:pre;margin:8px 0;color:#e2e8f0;
-}
-.codeblk .kw{color:#c084fc} .codeblk .s{color:#34d399} .codeblk .fn{color:#22d3ee}
-.codeblk .n{color:#fb923c} .codeblk .cm{color:#64748b;font-style:italic}
+.codeblk{background:var(--code-bg);border:1px solid #1e293b;border-radius:8px;padding:14px;font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.7;overflow-x:auto;white-space:pre;margin:8px 0;color:#e2e8f0}
+.codeblk .kw{color:#c084fc}.codeblk .s{color:#34d399}.codeblk .fn{color:#22d3ee}
+.codeblk .n{color:#fb923c}.codeblk .cm{color:#64748b;font-style:italic}
 .codeblk .blank{background:var(--purple);color:#0f172a;padding:1px 8px;border-radius:4px;font-weight:700}
-
 .desc{font-size:13px;color:var(--dim);line-height:1.6;margin-bottom:8px}
 .desc b{color:var(--text)}
 .lbl{font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:1px;font-weight:800;margin-top:14px;margin-bottom:4px}
-.sample{
-  background:var(--code-bg);border:1px solid #1e293b;border-radius:8px;
-  padding:10px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;
-  line-height:1.6;color:var(--green);white-space:pre;margin:4px 0 12px;
-}
-
-.inp{
-  width:100%;padding:10px 14px;background:var(--code-bg);border:1px solid var(--border);
-  border-radius:8px;color:var(--text);font-family:'JetBrains Mono',monospace;
-  font-size:12.5px;outline:none;transition:border-color .2s;resize:vertical;
-}
+.sample{background:var(--code-bg);border:1px solid #1e293b;border-radius:8px;padding:10px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.6;color:var(--green);white-space:pre;margin:4px 0 12px}
+.inp{width:100%;padding:10px 14px;background:var(--code-bg);border:1px solid var(--border);border-radius:8px;color:var(--text);font-family:'JetBrains Mono',monospace;font-size:12.5px;outline:none;transition:border-color .2s;resize:vertical}
 .inp:focus{border-color:var(--cyan)}
 .inp::placeholder{color:#475569}
 textarea.inp{min-height:110px;line-height:1.6}
-
-.test-inputs{
-  margin-top:10px;padding:10px 14px;background:rgba(251,146,60,.06);
-  border:1px solid rgba(251,146,60,.15);border-radius:8px;
-}
+.test-inputs{margin-top:10px;padding:10px 14px;background:rgba(251,146,60,.06);border:1px solid rgba(251,146,60,.15);border-radius:8px}
 .test-inputs label{font-size:11px;color:var(--orange);font-weight:700;display:block;margin-bottom:4px}
-.test-inputs input{
-  width:100%;padding:7px 10px;background:var(--code-bg);border:1px solid var(--border);
-  border-radius:6px;color:var(--text);font-family:'JetBrains Mono',monospace;font-size:12px;outline:none;
-}
+.test-inputs input{width:100%;padding:7px 10px;background:var(--code-bg);border:1px solid var(--border);border-radius:6px;color:var(--text);font-family:'JetBrains Mono',monospace;font-size:12px;outline:none}
 .test-inputs .tip{font-size:10px;color:var(--dim);margin-top:3px}
-
 .btns{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
-.b{
-  padding:7px 16px;border-radius:8px;border:none;font-family:'Nunito',sans-serif;
-  font-size:12px;font-weight:700;cursor:pointer;transition:.2s;display:flex;align-items:center;gap:5px;
-}
+.b{padding:7px 16px;border-radius:8px;border:none;font-family:'Nunito',sans-serif;font-size:12px;font-weight:700;cursor:pointer;transition:.2s;display:flex;align-items:center;gap:5px}
 .b:active{transform:scale(.97)}
 .b-run{background:linear-gradient(135deg,var(--cyan),#0891b2);color:#0f172a}
 .b-run:hover{box-shadow:0 4px 14px rgba(6,182,212,.3)}
@@ -137,466 +75,502 @@ textarea.inp{min-height:110px;line-height:1.6}
 .b-chk:hover{box-shadow:0 4px 14px rgba(52,211,153,.3)}
 .b-hint{background:var(--card2);color:var(--dim);border:1px solid var(--border)}
 .b-hint:hover{color:var(--text);border-color:var(--dim)}
+.b-ans{background:var(--card2);color:var(--orange);border:1px solid rgba(251,146,60,.3)}
+.b-ans:hover{border-color:var(--orange)}
+.b-scaffold{background:var(--card2);color:var(--purple);border:1px solid rgba(167,139,250,.3)}
+.b-scaffold:hover{border-color:var(--purple)}
 .b-rst{background:transparent;color:var(--dim);border:1px solid var(--border)}
 .b-rst:hover{color:var(--red);border-color:var(--red)}
-
-.out{
-  background:var(--code-bg);border:1px solid #1e293b;border-radius:8px;
-  padding:10px 14px;margin-top:8px;font-family:'JetBrains Mono',monospace;
-  font-size:12px;line-height:1.6;min-height:32px;white-space:pre-wrap;color:var(--green);
-}
+.out{background:var(--code-bg);border:1px solid #1e293b;border-radius:8px;padding:10px 14px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.6;min-height:32px;white-space:pre-wrap;color:var(--green)}
 .fb{padding:8px 14px;border-radius:8px;margin-top:8px;font-size:12px;font-weight:700;display:none;align-items:center;gap:6px}
 .fb.show{display:flex}
 .fb.pass{background:rgba(34,197,94,.1);color:var(--green);border:1px solid rgba(34,197,94,.2)}
 .fb.fail{background:rgba(248,113,113,.1);color:var(--red);border:1px solid rgba(248,113,113,.2)}
 .hintbox{display:none;padding:10px 14px;margin-top:8px;background:rgba(167,139,250,.07);border:1px solid rgba(167,139,250,.18);border-radius:8px;font-size:12px;color:var(--purple);line-height:1.5}
 .hintbox.show{display:block}
-
-.reflect{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;margin-top:24px}
-.reflect h3{font-size:14px;margin-bottom:10px;color:var(--green)}
-.reflect label{font-size:12px;font-weight:700;display:block;margin-bottom:4px}
-.reflect textarea{margin-bottom:10px}
-
+.scaffoldbox{display:none;padding:10px 14px;margin-top:8px;background:rgba(167,139,250,.07);border:1px solid rgba(167,139,250,.18);border-radius:8px;font-size:12px;color:var(--purple);line-height:1.5}
+.scaffoldbox.show{display:block}
+.scaffoldbox .codeblk{margin:6px 0 0;font-size:12px}
+.answerbox{display:none;margin-top:8px;padding:12px 14px;background:rgba(251,146,60,.06);border:1px solid rgba(251,146,60,.2);border-radius:8px}
+.answerbox.show{display:block}
+.answerbox .lbl{color:var(--orange)}
+.answerbox .codeblk{margin:4px 0 0;font-size:12px;border-color:rgba(251,146,60,.2)}
 .page{display:none}.page.on{display:block}
 ::-webkit-scrollbar{width:5px;height:5px}
 ::-webkit-scrollbar-thumb{background:var(--border);border-radius:99px}
-@media(max-width:600px){
-  .top-bar{padding:12px 14px}.tabs{padding:4px 14px}main{padding:14px 10px 60px}
-  .qc-top{padding:10px 12px}.qc-body{padding:0 12px 12px}
-}
+@media(max-width:600px){.top-bar{padding:12px 14px}.tabs{padding:4px 14px}main{padding:14px 10px 60px}.qc-top{padding:10px 12px}.qc-body{padding:0 12px 12px}}
 </style>
 </head>
 <body>
-
 <div class="top-bar">
-  <div class="brand">
-    <div class="brand-icon">Py</div>
-    <h1>Grade 7 <em>Python Prep</em> · DC3</h1>
-  </div>
-  <div class="score-pill">
-    <div class="score-bar"><div class="score-fill" id="sf" style="width:0%"></div></div>
-    <div class="score-label" id="sl">0 / 0</div>
-  </div>
+  <div class="brand"><div class="brand-icon">Py</div><h1>Grade 7 <em>Python Prep</em> · DC3</h1></div>
+  <div class="score-pill"><div class="score-bar"><div class="score-fill" id="sf" style="width:0%"></div></div><div class="score-label" id="sl">0 / 0</div></div>
 </div>
-
 <div class="tabs" id="tabs">
   <button class="tab on" data-p="lesson1">📘 Lesson 1</button>
   <button class="tab" data-p="lesson2">📗 Lesson 2</button>
   <button class="tab" data-p="lesson3">📙 Lesson 3</button>
   <button class="tab" data-p="homework">📝 Homework</button>
 </div>
-
 <main id="app"></main>
-
 <script>
 const DATA={
 lesson1:{title:"Lesson 1",sections:[
 {heading:"\u{1F539} Part 1 \u2013 Predict the Output",questions:[
-{id:"L1Q1",type:"predict",marks:1,title:"Q1 \u2013 String Repetition",
-code:'x = "hello"\nprint(x * 2)',answer:"hellohello",
-hint:"The * operator repeats a string. 'hello' * 2 joins it twice."},
-{id:"L1Q2",type:"predict",marks:1,title:"Q2 \u2013 String Indexing",
-code:'word = "cat"\nprint(word[0])\nprint(word[-1])',answer:"c\nt",
-hint:"word[0] is the first character. word[-1] is the last."},
-{id:"L1Q3",type:"predict",marks:1,title:"Q3 \u2013 String Length",
-code:'print(len("banana"))',answer:"6",
-hint:"len() counts every character. 'banana' has 6 letters."}
+{id:"L1Q1",type:"predict",marks:1,title:"Q1 \u2013 Repeating a String",
+code:'name = "Sam"\nprint(name * 3)',answer:"SamSamSam",
+hint:"The * operator repeats a string. 'Sam' * 3 joins it three times."},
+{id:"L1Q2",type:"predict",marks:1,title:"Q2 \u2013 Picking Characters",
+code:'word = "tiger"\nprint(word[1])\nprint(word[-2])',answer:"i\ne",
+hint:"word[1] is the second character (index starts at 0). word[-2] is the second-to-last."},
+{id:"L1Q3",type:"predict",marks:1,title:"Q3 \u2013 Counting Characters",
+code:'print(len("school"))',answer:"6",
+hint:"len() counts every character including spaces. 'school' has 6 letters."}
 ]},
 {heading:"\u{1F539} Part 2 \u2013 Code Completion",questions:[
-{id:"L1Q11",type:"complete",marks:1,title:"Q11 \u2013 range()",
-prompt:"The program below is meant to print numbers from 0 to 4.",
-code:'for i in ______(5):\n    print(i)',answer:"range",blank:"______",
-hint:"Python uses range() to generate a sequence of numbers."},
-{id:"L1Q12",type:"complete",marks:1,title:"Q12 \u2013 While condition",
-prompt:"The program below is meant to count down from 5 to 1.",
-code:'num = 5\n\nwhile ______:\n    print(num)\n    num = num - 1',
-answer:"num > 0",alt:["num>0","num >= 1","num>=1"],blank:"______",
-hint:"What condition keeps the loop going while num is 5, 4, 3, 2, 1?"},
-{id:"L1Q13",type:"complete",marks:1,title:"Q13 \u2013 Lowercase method",
-prompt:"The program below is meant to print the word in lowercase.",
-code:'word = "HELLO"\nprint(word.________())',answer:"lower",blank:"________",
-hint:"Python has a string method that converts to lowercase."}
+{id:"L1Q11",type:"complete",marks:1,title:"Q11 \u2013 Making a Loop",
+prompt:"The program below is meant to print numbers from 0 to 3.",
+code:'for i in ______(4):\n    print(i)',answer:"range",blank:"______",
+hint:"Python uses range() to create a sequence of numbers."},
+{id:"L1Q12",type:"complete",marks:1,title:"Q12 \u2013 Loop Condition",
+prompt:"The program below is meant to count down from 10 to 1 in steps of 2.",
+code:'num = 10\n\nwhile ______:\n    print(num)\n    num = num - 2',
+answer:"num > 0",alt:["num>0","num >= 2","num>=2","num >= 1","num>=1"],blank:"______",
+hint:"What condition keeps the loop running while num is still a positive number?"},
+{id:"L1Q13",type:"complete",marks:1,title:"Q13 \u2013 Uppercase Method",
+prompt:"The program below is meant to print the word in uppercase.",
+code:'word = "goodbye"\nprint(word.________())',answer:"upper",blank:"________",
+hint:"Python has a string method that converts all letters to CAPITALS."}
 ]},
 {heading:"\u{1F539} Task 1 \u2013 Modify the Code",questions:[
-{id:"L1Q21",type:"modify",marks:2,title:"Q21 \u2013 Print 1 to 10",
-prompt:"The program below currently prints numbers from 0 to 4.\nModify it so it prints numbers from 1 to 10.",
-orig:'for i in range(5):\n    print(i)',expected:"1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
-hint:"range(start, stop) \u2014 stop is excluded. range(1, 11) gives 1\u201310."},
-{id:"L1Q22",type:"modify",marks:2,title:"Q22 \u2013 Print Hello 3 times",
-prompt:"The program below currently prints Hello 5 times.\nModify it so it prints Hello 3 times.",
-orig:'for i in range(5):\n    print("Hello")',expected:"Hello\nHello\nHello",
-hint:"Change the number inside range() to control how many times the loop runs."}
+{id:"L1Q21",type:"modify",marks:2,title:"Q21 \u2013 Print 5 to 15",
+prompt:"The program below currently prints numbers from 0 to 4.\nModify it so it prints numbers from 5 to 15.",
+orig:'for i in range(5):\n    print(i)',expected:"5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15",
+hint:"range(start, stop) \u2014 stop is excluded, so range(5, 16) gives 5\u201315.",
+scaffold:'for i in range(______, ______):\n    print(i)',
+solution:'for i in range(5, 16):\n    print(i)'},
+{id:"L1Q22",type:"modify",marks:2,title:'Q22 \u2013 Print "Yes" 6 times',
+prompt:'The program below currently prints "Hi" 4 times.\nModify it so it prints "Yes" 6 times.',
+orig:'for i in range(4):\n    print("Hi")',expected:"Yes\nYes\nYes\nYes\nYes\nYes",
+hint:'Change the word inside print() and the number inside range().',
+scaffold:'for i in range(______):\n    print(______)',
+solution:'for i in range(6):\n    print("Yes")'}
 ]},
 {heading:"\u{1F539} Task 2 \u2013 Write Python Programs",questions:[
-{id:"L1Q26",type:"write",marks:2,title:"Q26 \u2013 Count From 2 to a Number",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a number\n\u2022 uses a while loop to print numbers starting from 2 up to that number",
-sample:"Enter a number: 5\n2\n3\n4\n5",inputs:["5"],expected:"2\n3\n4\n5",
-hint:"Start a variable at 2, loop while it's <= the user's number, print and increment."},
-{id:"L1Q27",type:"write",marks:2,title:"Q27 \u2013 Countdown to 1",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a number\n\u2022 uses a while loop to print numbers from that number down to 1",
-sample:"Enter a number: 3\n3\n2\n1",inputs:["3"],expected:"3\n2\n1",
-hint:"Start at the user's number, loop while > 0, print and subtract 1."},
-{id:"L1Q36",type:"write",marks:2,title:"Q36 \u2013 Numbers from 2 to 8",
-prompt:"Write a Python program that:\n\u2022 uses a for loop to print numbers from 2 to 8",
-sample:"2\n3\n4\n5\n6\n7\n8",inputs:[],expected:"2\n3\n4\n5\n6\n7\n8",
-hint:"Use range(2, 9) because the stop value is excluded."},
-{id:"L1Q37",type:"write",marks:2,title:"Q37 \u2013 Repeat Go",
-prompt:"Write a Python program that:\n\u2022 uses a for loop to print \"Go\" 4 times",
-sample:"Go\nGo\nGo\nGo",inputs:[],expected:"Go\nGo\nGo\nGo",
-hint:"Use range(4) to loop 4 times, printing Go each time."},
-{id:"L1Q46",type:"write",marks:2,title:"Q46 \u2013 Starts With Vowel",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word starts with a vowel, print it in uppercase\n\u2022 otherwise, print the first 2 letters",
-sample:"Enter a word: apple\nAPPLE",inputs:["apple"],expected:"APPLE",
-hint:"Check if word[0] is in 'aeiouAEIOU'. Use .upper() for uppercase, word[:2] for first 2 letters."},
-{id:"L1Q47",type:"write",marks:2,title:"Q47 \u2013 Ends With ing",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word ends with \"ing\", print the length of the word\n\u2022 otherwise, print the word in lowercase",
-sample:"Enter a word: running\n7",inputs:["running"],expected:"7",
-hint:"Use word.endswith('ing') or word[-3:] == 'ing'. len(word) gives the length."}
+{id:"L1Q26",type:"write",marks:2,title:"Q26 \u2013 Count From 3 to a Number",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a number\n\u2022 uses a while loop to print numbers starting from 3 up to that number",
+sample:"Enter a number: 7\n3\n4\n5\n6\n7",inputs:["7"],expected:"3\n4\n5\n6\n7",
+hint:"Start a counter at 3, keep looping while it is less than or equal to the number.",
+scaffold:'num = int(input("Enter a number: "))\ni = ______\nwhile i ______ num:\n    print(i)\n    i = i + ______',
+solution:'num = int(input("Enter a number: "))\ni = 3\nwhile i <= num:\n    print(i)\n    i = i + 1'},
+{id:"L1Q27",type:"write",marks:2,title:"Q27 \u2013 Countdown to Zero",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a number\n\u2022 uses a while loop to count down from that number to 0",
+sample:"Enter a number: 4\n4\n3\n2\n1\n0",inputs:["4"],expected:"4\n3\n2\n1\n0",
+hint:"Start at the user\u2019s number, loop while >= 0, subtract 1 each time.",
+scaffold:'num = int(input("Enter a number: "))\nwhile num ______ 0:\n    print(______)\n    num = num - ______',
+solution:'num = int(input("Enter a number: "))\nwhile num >= 0:\n    print(num)\n    num = num - 1'},
+{id:"L1Q36",type:"write",marks:2,title:"Q36 \u2013 Numbers from 5 to 12",
+prompt:"Write a Python program that:\n\u2022 uses a for loop to print numbers from 5 to 12",
+sample:"5\n6\n7\n8\n9\n10\n11\n12",inputs:[],expected:"5\n6\n7\n8\n9\n10\n11\n12",
+hint:"Use range(5, 13) because the stop value is excluded.",
+scaffold:'for i in range(______, ______):\n    print(______)',
+solution:'for i in range(5, 13):\n    print(i)'},
+{id:"L1Q37",type:"write",marks:2,title:'Q37 \u2013 Repeat "Jump"',
+prompt:'Write a Python program that:\n\u2022 uses a for loop to print "Jump" 5 times',
+sample:"Jump\nJump\nJump\nJump\nJump",inputs:[],expected:"Jump\nJump\nJump\nJump\nJump",
+hint:'Use range(5) to loop 5 times, printing "Jump" each time.',
+scaffold:'for i in range(______):\n    print(______)',
+solution:'for i in range(5):\n    print("Jump")'},
+{id:"L1Q46",type:"write",marks:2,title:"Q46 \u2013 First Letter Check",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the first letter is uppercase, print the word reversed\n\u2022 otherwise, print the length of the word",
+sample:"Enter a word: Hello\nolleH",inputs:["Hello"],expected:"olleH",
+hint:"Use word[0].isupper() to check. word[::-1] reverses. len(word) gives the length.",
+scaffold:'word = input("Enter a word: ")\nif word[0].______():\n    print(word[______])\nelse:\n    print(______(word))',
+solution:'word = input("Enter a word: ")\nif word[0].isupper():\n    print(word[::-1])\nelse:\n    print(len(word))'},
+{id:"L1Q47",type:"write",marks:2,title:'Q47 \u2013 Ends With "ed"',
+prompt:'Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word ends with "ed", print the word without the last 2 letters\n\u2022 otherwise, print the word in uppercase',
+sample:"Enter a word: played\nplay",inputs:["played"],expected:"play",
+hint:'Use word[-2:] == "ed" or word.endswith("ed"). word[:-2] removes the last 2 characters.',
+scaffold:'word = input("Enter a word: ")\nif word.______(______):\n    print(word[______])\nelse:\n    print(word.______())',
+solution:'word = input("Enter a word: ")\nif word.endswith("ed"):\n    print(word[:-2])\nelse:\n    print(word.upper())'}
 ]}
 ]},
 
 lesson2:{title:"Lesson 2",sections:[
 {heading:"\u{1F539} Part 1 \u2013 Predict the Output",questions:[
 {id:"L2Q1",type:"predict",marks:1,title:"Q1 \u2013 Slicing with Step",
-code:'text = "Python"\nprint(text[::2])',answer:"Pto",
-hint:"text[::2] takes every 2nd character: P(0), t(2), o(4)."},
-{id:"L2Q2",type:"predict",marks:1,title:"Q2 \u2013 For Loop Print",
-code:'for i in range(3):\n    print("Hi", i)',answer:"Hi 0\nHi 1\nHi 2",
-hint:"range(3) gives 0, 1, 2. print('Hi', i) puts a space between."},
-{id:"L2Q3",type:"predict",marks:1,title:"Q3 \u2013 While Countdown",
-code:'num = 3\nwhile num > 0:\n    print(num)\n    num = num - 1',answer:"3\n2\n1",
-hint:"Starts at 3, prints, subtracts 1. Stops when num reaches 0."}
+code:'msg = "Coding"\nprint(msg[1::2])',answer:"oig",
+hint:"msg[1::2] starts at index 1, then takes every 2nd character: o(1), i(3), g(5)."},
+{id:"L2Q2",type:"predict",marks:1,title:"Q2 \u2013 Loop with Text",
+code:'for i in range(4):\n    print("Go", i)',answer:"Go 0\nGo 1\nGo 2\nGo 3",
+hint:"range(4) gives 0, 1, 2, 3. print('Go', i) puts a space between them."},
+{id:"L2Q3",type:"predict",marks:1,title:"Q3 \u2013 While Loop Stopping",
+code:'x = 4\nwhile x > 1:\n    print(x)\n    x = x - 1',answer:"4\n3\n2",
+hint:"Starts at 4, prints, subtracts 1. Stops when x reaches 1 (not > 1)."}
 ]},
 {heading:"\u{1F539} Part 2 \u2013 Code Completion",questions:[
-{id:"L2Q4",type:"complete",marks:1,title:"Q4 \u2013 Length of a Word",
-prompt:"The program below is meant to print the length of a word.",
-code:'print(len(________))',answer:'"hello"',
-alt:['"word"','"test"','"cat"',"'hello'","'word'","'test'","'cat'",'"Python"',"'Python'"],
-blank:"________",hint:"Put any string in quotes inside len(), e.g. len('hello')."},
-{id:"L2Q5",type:"complete",marks:1,title:"Q5 \u2013 Print Yes 3 Times",
-prompt:"The program below is meant to print \"Yes\" 3 times.",
-code:'______ i in range(3):\n    print("Yes")',answer:"for",blank:"______",
+{id:"L2Q4",type:"complete",marks:1,title:"Q4 \u2013 First 3 Characters",
+prompt:"The program below is meant to print the first 3 characters of a word.",
+code:'word = "python"\nprint(word[:______])',answer:"3",blank:"______",
+hint:"Slicing word[:3] gives characters at index 0, 1, 2 \u2014 the first 3."},
+{id:"L2Q5",type:"complete",marks:1,title:'Q5 \u2013 Print "Wow" 5 Times',
+prompt:'The program below is meant to print "Wow" 5 times.',
+code:'______ i in range(5):\n    print("Wow")',answer:"for",blank:"______",
 hint:"Which keyword starts a for loop in Python?"},
-{id:"L2Q6",type:"complete",marks:1,title:"Q6 \u2013 Longer Than 4",
-prompt:"The program below is meant to check if the word is longer than 4 letters.",
-code:'if len(word) ______ 4:',answer:">",blank:"______",
-hint:"Which comparison operator means 'greater than'?"}
+{id:"L2Q6",type:"complete",marks:1,title:"Q6 \u2013 Shorter Than 3",
+prompt:"The program below is meant to check if the name has fewer than 3 letters.",
+code:'if len(name) ______ 3:',answer:"<",blank:"______",
+hint:"Which comparison operator means 'less than'?"}
 ]},
 {heading:"\u{1F539} Task 1 \u2013 Modify the Code",questions:[
-{id:"L2Q7",type:"modify",marks:2,title:"Q7 \u2013 Count Up 1 to 5",
-prompt:"The program below currently counts down from 5.\nModify it so it counts up from 1 to 5.",
-orig:'num = 5\n\nwhile num > 0:\n    print(num)\n    num = num - 1',expected:"1\n2\n3\n4\n5",
-hint:"Start num at 1, change condition to num <= 5, add 1 instead of subtracting."}
+{id:"L2Q7",type:"modify",marks:2,title:"Q7 \u2013 Count Up 2 to 10",
+prompt:"The program below currently counts down from 10 to 1.\nModify it so it counts up from 2 to 10.",
+orig:'num = 10\n\nwhile num > 0:\n    print(num)\n    num = num - 1',expected:"2\n3\n4\n5\n6\n7\n8\n9\n10",
+hint:"Start num at 2, change condition to num <= 10, and add 1 instead of subtracting.",
+scaffold:'num = ______\n\nwhile num ______ 10:\n    print(num)\n    num = num + ______',
+solution:'num = 2\n\nwhile num <= 10:\n    print(num)\n    num = num + 1'}
 ]},
 {heading:"\u{1F539} Task 2 \u2013 Write Python Programs",questions:[
-{id:"L2Q8",type:"write",marks:2,title:"Q8 \u2013 Stop on end",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 keeps asking until the user enters \"end\"\n\u2022 when end is entered, print: Done",
-sample:"Enter a word: go\nEnter a word: run\nEnter a word: end\nDone",
-inputs:["go","run","end"],expected:"Done",
-hint:"Use a while loop. Keep asking with input() until the word equals 'end', then print Done."},
-{id:"L2Q9",type:"write",marks:2,title:"Q9 \u2013 Multiples of 3",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a number\n\u2022 uses a while loop to print multiples of 3 up to that number",
-sample:"Enter a number: 10\n0\n3\n6\n9",inputs:["10"],expected:"0\n3\n6\n9",
-hint:"Start at 0, add 3 each time, loop while <= the user's input."},
-{id:"L2Q10",type:"write",marks:2,title:"Q10 \u2013 Name Starts With A",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a name\n\u2022 keeps asking until the name starts with \"A\"\n\u2022 then print: Accepted",
-sample:"Enter a name: Sam\nEnter a name: Ahmed\nAccepted",
-inputs:["Sam","Ahmed"],expected:"Accepted",
-hint:"Check if name[0] == 'A' or name.startswith('A')."},
-{id:"L2Q11",type:"write",marks:2,title:"Q11 \u2013 Print Numbers +1",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a number\n\u2022 uses a for loop to print numbers from 1 up to number + 1",
-sample:"Enter a number: 3\n1\n2\n3\n4",inputs:["3"],expected:"1\n2\n3\n4",
-hint:"If the user enters 3, you need range(1, 5) to print 1, 2, 3, 4."},
-{id:"L2Q12",type:"write",marks:2,title:"Q12 \u2013 Reverse Range",
-prompt:"Write a Python program that:\n\u2022 uses a for loop to print numbers from 8 down to 3",
-sample:"8\n7\n6\n5\n4\n3",inputs:[],expected:"8\n7\n6\n5\n4\n3",
-hint:"Use range(8, 2, -1) \u2014 start at 8, stop before 2, step -1."},
-{id:"L2Q13",type:"write",marks:2,title:"Q13 \u2013 Middle Letter or Full Word",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word length is odd \u2192 print the middle letter\n\u2022 otherwise \u2192 print the word in uppercase",
-sample:"Enter a word: cat\na",inputs:["cat"],expected:"a",
-hint:"len(word) % 2 != 0 means odd. Middle index = len(word) // 2."}
+{id:"L2Q8",type:"write",marks:2,title:'Q8 \u2013 Password Checker',
+prompt:'Write a Python program that:\n\u2022 asks the user to enter a password\n\u2022 keeps asking until the user enters "secret"\n\u2022 when correct, print: Access granted',
+sample:"Enter password: hello\nEnter password: secret\nAccess granted",
+inputs:["hello","secret"],expected:"Access granted",
+hint:'Use a while loop. Keep asking with input() until the password equals "secret".',
+scaffold:'password = input("Enter password: ")\nwhile password ______ "secret":\n    password = input(______)\nprint(______)',
+solution:'password = input("Enter password: ")\nwhile password != "secret":\n    password = input("Enter password: ")\nprint("Access granted")'},
+{id:"L2Q9",type:"write",marks:2,title:"Q9 \u2013 Multiples of 5",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a number\n\u2022 uses a while loop to print multiples of 5 up to that number",
+sample:"Enter a number: 16\n0\n5\n10\n15",inputs:["16"],expected:"0\n5\n10\n15",
+hint:"Start at 0, add 5 each time, loop while the number is <= the user\u2019s input.",
+scaffold:'num = int(input("Enter a number: "))\ni = ______\nwhile i ______ num:\n    print(i)\n    i = i + ______',
+solution:'num = int(input("Enter a number: "))\ni = 0\nwhile i <= num:\n    print(i)\n    i = i + 5'},
+{id:"L2Q10",type:"write",marks:2,title:'Q10 \u2013 Colour Starts With B',
+prompt:'Write a Python program that:\n\u2022 asks the user to enter a colour\n\u2022 keeps asking until the colour starts with "B"\n\u2022 then print: Nice choice',
+sample:"Enter a colour: Red\nEnter a colour: Blue\nNice choice",
+inputs:["Red","Blue"],expected:"Nice choice",
+hint:'Check if colour[0] == "B" or use colour.startswith("B").',
+scaffold:'colour = input("Enter a colour: ")\nwhile not colour.______(______):\n    colour = input(______)\nprint(______)',
+solution:'colour = input("Enter a colour: ")\nwhile not colour.startswith("B"):\n    colour = input("Enter a colour: ")\nprint("Nice choice")'},
+{id:"L2Q11",type:"write",marks:2,title:"Q11 \u2013 Numbers to n + 2",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a number\n\u2022 uses a for loop to print numbers from 1 up to number + 2",
+sample:"Enter a number: 3\n1\n2\n3\n4\n5",inputs:["3"],expected:"1\n2\n3\n4\n5",
+hint:"If the user enters 3, you need range(1, 6) to print 1 through 5.",
+scaffold:'num = int(input("Enter a number: "))\nfor i in range(______, num + ______):\n    print(i)',
+solution:'num = int(input("Enter a number: "))\nfor i in range(1, num + 3):\n    print(i)'},
+{id:"L2Q12",type:"write",marks:2,title:"Q12 \u2013 Count Down 10 to 4",
+prompt:"Write a Python program that:\n\u2022 uses a for loop to print numbers from 10 down to 4",
+sample:"10\n9\n8\n7\n6\n5\n4",inputs:[],expected:"10\n9\n8\n7\n6\n5\n4",
+hint:"Use range(10, 3, -1) \u2014 start at 10, stop before 3, step -1.",
+scaffold:'for i in range(______, ______, ______):\n    print(i)',
+solution:'for i in range(10, 3, -1):\n    print(i)'},
+{id:"L2Q13",type:"write",marks:2,title:"Q13 \u2013 First and Last or Lowercase",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word length is odd \u2192 print the first and last letter joined together\n\u2022 otherwise \u2192 print the word in lowercase",
+sample:"Enter a word: tiger\ntr",inputs:["tiger"],expected:"tr",
+hint:'len(word) % 2 != 0 means odd. word[0] + word[-1] joins first and last.',
+scaffold:'word = input("Enter a word: ")\nif len(word) % 2 ______ 0:\n    print(word[______] + word[______])\nelse:\n    print(word.______())',
+solution:'word = input("Enter a word: ")\nif len(word) % 2 != 0:\n    print(word[0] + word[-1])\nelse:\n    print(word.lower())'}
 ]}
 ]},
 
 lesson3:{title:"Lesson 3",sections:[
 {heading:"\u{1F539} Part 1 \u2013 Explain the Code",questions:[
-{id:"L3Q1",type:"explain",marks:1,title:"Q1 \u2013 Input and Upper",
-code:'name = input("Enter name: ")\nprint(name.upper())',
-model:"This program asks the user to enter their name, then prints it in all uppercase letters.",
-hint:"Think about what input() does and what .upper() does to a string."},
-{id:"L3Q2",type:"explain",marks:1,title:"Q2 \u2013 Length Condition",
-code:'if len(word) == 5:',
-model:"This checks if the variable word has exactly 5 characters.",
-hint:"len() counts characters. == checks if two values are equal."}
+{id:"L3Q1",type:"explain",marks:1,title:"Q1 \u2013 Doubling Age",
+code:'age = int(input("Enter age: "))\nprint(age * 2)',
+model:"This program asks the user to type their age, converts it to a whole number, then prints double that age.",
+hint:"Think about what int() does to text, and what multiplying a number by 2 gives you."},
+{id:"L3Q2",type:"explain",marks:1,title:"Q2 \u2013 Checking First Letter",
+code:'if word[0] == "A":',
+model:'This checks if the first character of the variable word is the letter A.',
+hint:"word[0] gets the first character. == checks if two things are equal."}
 ]},
 {heading:"\u{1F539} Part 2 \u2013 Code Completion",questions:[
-{id:"L3Q3",type:"complete",marks:1,title:"Q3 \u2013 Until stop",
-prompt:"The program below is meant to keep asking until the user enters \"stop\".",
-code:'while word != "stop":\n    word = ______',answer:"input()",
-alt:['input("Enter a word: ")','input("Enter word: ")','input("Word: ")'],
-blank:"______",hint:"What Python function reads user input from the keyboard?"},
-{id:"L3Q4",type:"complete",marks:1,title:"Q4 \u2013 Number with Word",
-prompt:"The program below is meant to print numbers with a word.",
-code:'print(i, ______)',answer:'"run"',
-alt:['"word"','"hello"',"'run'","'word'","'hello'"],blank:"______",
-hint:"Put a string in quotes as the second argument to print."}
+{id:"L3Q3",type:"complete",marks:1,title:'Q3 \u2013 Until "quit"',
+prompt:'The program below is meant to keep asking until the user types "quit".',
+code:'while word != "quit":\n    word = ______',answer:"input()",
+alt:['input("Enter a word: ")','input("Enter word: ")','input("Type: ")'],
+blank:"______",hint:"What Python function lets you read text typed by the user?"},
+{id:"L3Q4",type:"complete",marks:1,title:"Q4 \u2013 Printing with Text",
+prompt:'The program below is meant to print each number with the word "go".',
+code:'for i in range(3):\n    print(i, ______)',answer:'"go"',
+alt:['"go"',"'go'"],blank:"______",
+hint:'Put a string in quotes as the second thing inside print().'}
 ]},
 {heading:"\u{1F539} Task 1 \u2013 Modify the Code",questions:[
-{id:"L3Q5",type:"modify",marks:2,title:"Q5 \u2013 Print in Lowercase",
-prompt:"The program below prints a word in uppercase.\nModify it so it prints the word in lowercase.",
-orig:'word = input()\nprint(word.upper())',expected:null,
-hint:"Replace .upper() with the method that converts to lowercase: .lower()"}
+{id:"L3Q5",type:"modify",marks:2,title:"Q5 \u2013 Repeat Word 3 Times",
+prompt:"The program below prints a word reversed.\nModify it so it prints the word repeated 3 times instead.",
+orig:'word = input()\nprint(word[::-1])',expected:null,
+hint:"Replace word[::-1] with word * 3 to repeat it three times.",
+scaffold:'word = input()\nprint(word ______ 3)',
+solution:'word = input()\nprint(word * 3)'}
 ]},
 {heading:"\u{1F539} Task 2 \u2013 Write Python Programs",questions:[
-{id:"L3Q6",type:"write",marks:2,title:"Q6 \u2013 Count 5 to 10",
-prompt:"Write a Python program that:\n\u2022 uses a while loop to print numbers from 5 to 10",
-sample:"5\n6\n7\n8\n9\n10",inputs:[],expected:"5\n6\n7\n8\n9\n10",
-hint:"Start num at 5, loop while num <= 10, print and add 1."},
-{id:"L3Q7",type:"write",marks:2,title:"Q7 \u2013 Multiply by 2",
-prompt:"Write a Python program that:\n\u2022 starts at 1\n\u2022 multiplies the number by 2 each time\n\u2022 stops when the number reaches 32",
-sample:"1\n2\n4\n8\n16\n32",inputs:[],expected:"1\n2\n4\n8\n16\n32",
-hint:"Start at 1, loop while num <= 32, print then multiply by 2."},
-{id:"L3Q8",type:"write",marks:2,title:"Q8 \u2013 Even Number Checker",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a number\n\u2022 keeps asking until the user enters an EVEN number\n\u2022 then print: Accepted",
-sample:"Enter a number: 3\nEnter a number: 7\nEnter a number: 8\nAccepted",
-inputs:["3","7","8"],expected:"Accepted",
-hint:"Use num % 2 == 0 to check if even. Loop until it is."},
-{id:"L3Q10",type:"write",marks:2,title:"Q10 \u2013 Print Word with Numbers",
-prompt:"Write a Python program that:\n\u2022 uses a for loop to print numbers from 1 to 3 with the word \"run\"",
-sample:"1 run\n2 run\n3 run",inputs:[],expected:"1 run\n2 run\n3 run",
-hint:"Use range(1, 4) and print(i, 'run')."},
-{id:"L3Q11",type:"write",marks:2,title:"Q11 \u2013 Countdown",
-prompt:"Write a Python program that:\n\u2022 uses a for loop to print numbers from 5 down to 1",
-sample:"5\n4\n3\n2\n1",inputs:[],expected:"5\n4\n3\n2\n1",
-hint:"Use range(5, 0, -1) to count backwards."},
-{id:"L3Q12",type:"write",marks:2,title:"Q12 \u2013 Long Word Split",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word has more than 6 letters \u2192 print the first 3 letters\n\u2022 otherwise \u2192 print the last 3 letters",
-sample:"Enter a word: computer\ncom",inputs:["computer"],expected:"com",
-hint:"len(word) > 6 as the condition. word[:3] first 3, word[-3:] last 3."},
-{id:"L3Q13",type:"write",marks:2,title:"Q13 \u2013 Contains Letter a",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word contains \"a\" \u2192 print it in uppercase\n\u2022 otherwise \u2192 print the length",
-sample:"Enter a word: cat\nCAT",inputs:["cat"],expected:"CAT",
-hint:"'a' in word to check. .upper() for uppercase, len() for length."}
+{id:"L3Q6",type:"write",marks:2,title:"Q6 \u2013 Count 10 to 20",
+prompt:"Write a Python program that:\n\u2022 uses a while loop to print numbers from 10 to 20",
+sample:"10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20",inputs:[],expected:"10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20",
+hint:"Start num at 10, loop while num <= 20, print and add 1.",
+scaffold:'num = ______\nwhile num <= ______:\n    print(num)\n    num = num + 1',
+solution:'num = 10\nwhile num <= 20:\n    print(num)\n    num = num + 1'},
+{id:"L3Q7",type:"write",marks:2,title:"Q7 \u2013 Multiply by 3",
+prompt:"Write a Python program that:\n\u2022 starts at 2\n\u2022 multiplies the number by 3 each time\n\u2022 stops when the number passes 100",
+sample:"2\n6\n18\n54",inputs:[],expected:"2\n6\n18\n54",
+hint:"Start at 2, loop while num <= 100, print then multiply by 3.",
+scaffold:'num = ______\nwhile num <= ______:\n    print(num)\n    num = num * ______',
+solution:'num = 2\nwhile num <= 100:\n    print(num)\n    num = num * 3'},
+{id:"L3Q8",type:"write",marks:2,title:"Q8 \u2013 Divisible by 5 Checker",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a number\n\u2022 keeps asking until the number is divisible by 5\n\u2022 then print: Accepted",
+sample:"Enter a number: 7\nEnter a number: 3\nEnter a number: 10\nAccepted",
+inputs:["7","3","10"],expected:"Accepted",
+hint:"Use num % 5 == 0 to check divisibility by 5.",
+scaffold:'num = int(input("Enter a number: "))\nwhile num % ______ != ______:\n    num = int(input(______))\nprint("Accepted")',
+solution:'num = int(input("Enter a number: "))\nwhile num % 5 != 0:\n    num = int(input("Enter a number: "))\nprint("Accepted")'},
+{id:"L3Q10",type:"write",marks:2,title:'Q10 \u2013 Numbers with "jump"',
+prompt:'Write a Python program that:\n\u2022 uses a for loop to print numbers from 1 to 4 with the word "jump"',
+sample:"1 jump\n2 jump\n3 jump\n4 jump",inputs:[],expected:"1 jump\n2 jump\n3 jump\n4 jump",
+hint:'Use range(1, 5) and print(i, "jump").',
+scaffold:'for i in range(______, ______):\n    print(i, ______)',
+solution:'for i in range(1, 5):\n    print(i, "jump")'},
+{id:"L3Q11",type:"write",marks:2,title:"Q11 \u2013 Count Down 10 to 6",
+prompt:"Write a Python program that:\n\u2022 uses a for loop to print numbers from 10 down to 6",
+sample:"10\n9\n8\n7\n6",inputs:[],expected:"10\n9\n8\n7\n6",
+hint:"Use range(10, 5, -1) to count backwards. 5 is excluded, so 6 is the last.",
+scaffold:'for i in range(______, ______, ______):\n    print(i)',
+solution:'for i in range(10, 5, -1):\n    print(i)'},
+{id:"L3Q12",type:"write",marks:2,title:"Q12 \u2013 Long or Short Word",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word has more than 5 letters \u2192 print the last 4 letters\n\u2022 otherwise \u2192 print the first 2 letters",
+sample:"Enter a word: keyboard\noard",inputs:["keyboard"],expected:"oard",
+hint:"len(word) > 5. word[-4:] gives the last 4, word[:2] gives the first 2.",
+scaffold:'word = input("Enter a word: ")\nif len(word) ______ 5:\n    print(word[______:])\nelse:\n    print(word[:______])',
+solution:'word = input("Enter a word: ")\nif len(word) > 5:\n    print(word[-4:])\nelse:\n    print(word[:2])'},
+{id:"L3Q13",type:"write",marks:2,title:'Q13 \u2013 Contains "e"',
+prompt:'Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word contains the letter "e" \u2192 print the word reversed\n\u2022 otherwise \u2192 print the number of letters',
+sample:"Enter a word: code\nedoc",inputs:["code"],expected:"edoc",
+hint:'"e" in word checks if it contains "e". word[::-1] reverses. len(word) gives length.',
+scaffold:'word = input("Enter a word: ")\nif ______ in word:\n    print(word[______])\nelse:\n    print(______(word))',
+solution:'word = input("Enter a word: ")\nif "e" in word:\n    print(word[::-1])\nelse:\n    print(len(word))'}
 ]}
 ]},
 
 homework:{title:"Homework",sections:[
 {heading:"\u{1F539} Predict the Output",questions:[
-{id:"HQ1",type:"predict",marks:1,title:"Q1 \u2013 Range Multiply",
-code:'for i in range(1,4):\n    print(i * 2)',answer:"2\n4\n6",
-hint:"range(1,4) gives 1, 2, 3. Multiply each by 2."},
-{id:"HQ2",type:"predict",marks:1,title:"Q2 \u2013 Concatenation",
-code:'print("a" + "b" + "c")',answer:"abc",
-hint:"The + operator joins strings without spaces."}
+{id:"HQ1",type:"predict",marks:1,title:"Q1 \u2013 Range and Multiply",
+code:'for i in range(2, 5):\n    print(i * 3)',answer:"6\n9\n12",
+hint:"range(2, 5) gives 2, 3, 4. Multiply each by 3."},
+{id:"HQ2",type:"predict",marks:1,title:"Q2 \u2013 String Repetition",
+code:'print("ha" * 3)',answer:"hahaha",
+hint:"The * operator repeats the string 3 times and joins them."}
 ]},
 {heading:"\u{1F539} Code Completion",questions:[
-{id:"HQ3",type:"complete",marks:1,title:"Q3 \u2013 Slice cho from school",
-prompt:"The program below is meant to print \"cho\" from the word \"school\".",
-code:'text = "school"\nprint(text[______])',answer:"2:5",blank:"______",
-hint:"s(0) c(1) h(2) o(3) o(4) l(5). 'cho' is index 2 to 4, slice 2:5."},
-{id:"HQ4",type:"complete",marks:1,title:"Q4 \u2013 Print Loop Variable",
-prompt:"The program below is meant to print numbers from 0 up to the user input.",
-code:'num = int(input())\n\nfor i in range(num):\n    print(______)',answer:"i",blank:"______",
-hint:"The loop variable holding the current number."}
+{id:"HQ3",type:"complete",marks:1,title:'Q3 \u2013 Slice "ell" from "hello"',
+prompt:'The program below is meant to print "ell" from the word "hello".',
+code:'text = "hello"\nprint(text[______])',answer:"1:4",blank:"______",
+hint:'h(0) e(1) l(2) l(3) o(4). "ell" is index 1 to 3, so the slice is 1:4.'},
+{id:"HQ4",type:"complete",marks:1,title:"Q4 \u2013 Loop with Range",
+prompt:"The program below is meant to print numbers from 3 to 6.",
+code:'for i in ______(3, 7):\n    print(i)',answer:"range",blank:"______",
+hint:"Which Python function generates a sequence of numbers?"}
 ]},
 {heading:"\u{1F539} Modify the Code",questions:[
-{id:"HQ5",type:"modify",marks:2,title:"Q5 \u2013 Even Numbers Only",
-prompt:"The program below prints numbers from 0 to 4.\nModify it so it prints only even numbers.",
-orig:'for i in range(5):\n    print(i)',expected:"0\n2\n4",
-hint:"Use range(0, 5, 2) to step by 2, or add if i % 2 == 0."}
+{id:"HQ5",type:"modify",marks:2,title:"Q5 \u2013 Odd Numbers Only",
+prompt:"The program below prints numbers from 1 to 6.\nModify it so it prints only odd numbers from 1 to 9.",
+orig:'for i in range(1, 7):\n    print(i)',expected:"1\n3\n5\n7\n9",
+hint:"Use range(1, 10, 2) to step by 2 starting from 1.",
+scaffold:'for i in range(______, ______, ______):\n    print(i)',
+solution:'for i in range(1, 10, 2):\n    print(i)'}
 ]},
 {heading:"\u{1F539} Write Python Programs",questions:[
-{id:"HQ6",type:"write",marks:2,title:"Q6 \u2013 Pattern Numbers",
-prompt:"Write a Python program that:\n\u2022 starts at 1\n\u2022 adds 2 each time\n\u2022 prints 5 numbers",
-sample:"1\n3\n5\n7\n9",inputs:[],expected:"1\n3\n5\n7\n9",
-hint:"Use range(1, 10, 2) or a while loop starting at 1, adding 2."},
-{id:"HQ7",type:"write",marks:2,title:"Q7 \u2013 Letters Using Index",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 uses a while loop and an index to print each letter on a new line",
-sample:"Enter a word: dog\nd\no\ng",inputs:["dog"],expected:"d\no\ng",
-hint:"Start index at 0, loop while index < len(word), print word[index], increment."},
-{id:"HQ8",type:"write",marks:2,title:"Q8 \u2013 Cube Numbers",
-prompt:"Write a Python program that:\n\u2022 uses a for loop to print the cube of numbers from 1 to 4",
-sample:"1\n8\n27\n64",inputs:[],expected:"1\n8\n27\n64",
-hint:"Loop range(1, 5), print i ** 3 (i cubed)."},
-{id:"HQ9",type:"write",marks:2,title:"Q9 \u2013 Every Second Letter",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 uses a for loop to print every second letter",
-sample:"Enter a word: python\npto",inputs:["python"],expected:"pto",
-hint:"Use word[::2] or loop with range(0, len(word), 2)."},
-{id:"HQ10",type:"write",marks:2,title:"Q10 \u2013 Count by 3s",
-prompt:"Write a Python program that:\n\u2022 uses a for loop to print numbers from 0 to 15 in steps of 3",
-sample:"0\n3\n6\n9\n12\n15",inputs:[],expected:"0\n3\n6\n9\n12\n15",
-hint:"Use range(0, 16, 3) \u2014 15 must be included, so stop at 16."},
-{id:"HQ11",type:"write",marks:2,title:"Q11 \u2013 Starts Uppercase",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the first letter is uppercase \u2192 print the last 2 letters\n\u2022 otherwise \u2192 print the word in uppercase",
-sample:"Enter a word: Python\non",inputs:["Python"],expected:"on",
-hint:"word[0].isupper() to check. word[-2:] gives last 2 letters."},
-{id:"HQ12",type:"write",marks:2,title:"Q12 \u2013 Short Word Rule",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word has fewer than 4 letters \u2192 print the word twice\n\u2022 otherwise \u2192 print the first letter",
-sample:"Enter a word: pen\npenpen",inputs:["pen"],expected:"penpen",
-hint:"len(word) < 4. word * 2 or word + word repeats it."},
-{id:"HQ13",type:"write",marks:2,title:"Q13 \u2013 Even Length Word",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the length is even \u2192 print the first half\n\u2022 otherwise \u2192 print the second half",
-sample:"Enter a word: code\nco",inputs:["code"],expected:"co",
-hint:"First half: word[:len(word)//2]. Second half: word[len(word)//2:]."},
-{id:"HQ14",type:"write",marks:2,title:"Q14 \u2013 Special Ending Rule",
-prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word ends with \"s\" \u2192 print it in uppercase\n\u2022 otherwise \u2192 print the word reversed",
-sample:"Enter a word: cats\nCATS",inputs:["cats"],expected:"CATS",
-hint:"word.endswith('s') or word[-1] == 's'. Reverse: word[::-1]."}
+{id:"HQ6",type:"write",marks:2,title:"Q6 \u2013 Pattern: Add 3",
+prompt:"Write a Python program that:\n\u2022 starts at 2\n\u2022 adds 3 each time\n\u2022 prints 5 numbers",
+sample:"2\n5\n8\n11\n14",inputs:[],expected:"2\n5\n8\n11\n14",
+hint:"Use range(2, 15, 3) or a while loop starting at 2, adding 3.",
+scaffold:'for i in range(______, ______, ______):\n    print(i)',
+solution:'for i in range(2, 15, 3):\n    print(i)'},
+{id:"HQ7",type:"write",marks:2,title:"Q7 \u2013 Print Letters Backwards",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 uses a while loop and an index to print each letter backwards (last to first)",
+sample:"Enter a word: cat\nt\na\nc",inputs:["cat"],expected:"t\na\nc",
+hint:"Start index at len(word) - 1, loop while index >= 0, print word[index], subtract 1.",
+scaffold:'word = input("Enter a word: ")\ni = len(word) - ______\nwhile i ______ 0:\n    print(word[i])\n    i = i - ______',
+solution:'word = input("Enter a word: ")\ni = len(word) - 1\nwhile i >= 0:\n    print(word[i])\n    i = i - 1'},
+{id:"HQ8",type:"write",marks:2,title:"Q8 \u2013 Square Numbers",
+prompt:"Write a Python program that:\n\u2022 uses a for loop to print the square of numbers from 1 to 5",
+sample:"1\n4\n9\n16\n25",inputs:[],expected:"1\n4\n9\n16\n25",
+hint:"Loop range(1, 6), print i ** 2 (i squared).",
+scaffold:'for i in range(______, ______):\n    print(i ** ______)',
+solution:'for i in range(1, 6):\n    print(i ** 2)'},
+{id:"HQ9",type:"write",marks:2,title:"Q9 \u2013 Every Third Letter",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 uses a for loop to print every third letter",
+sample:"Enter a word: programming\nprmn",inputs:["programming"],expected:"prmn",
+hint:"Use word[::3] or loop with range(0, len(word), 3).",
+scaffold:'word = input("Enter a word: ")\nresult = ""\nfor i in range(0, len(word), ______):\n    result = result + word[______]\nprint(result)',
+solution:'word = input("Enter a word: ")\nresult = ""\nfor i in range(0, len(word), 3):\n    result = result + word[i]\nprint(result)'},
+{id:"HQ10",type:"write",marks:2,title:"Q10 \u2013 Count by 4s",
+prompt:"Write a Python program that:\n\u2022 uses a for loop to print numbers from 0 to 20 in steps of 4",
+sample:"0\n4\n8\n12\n16\n20",inputs:[],expected:"0\n4\n8\n12\n16\n20",
+hint:"Use range(0, 21, 4) \u2014 20 must be included, so stop at 21.",
+scaffold:'for i in range(______, ______, ______):\n    print(i)',
+solution:'for i in range(0, 21, 4):\n    print(i)'},
+{id:"HQ11",type:"write",marks:2,title:"Q11 \u2013 Last Letter Uppercase",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the last letter is uppercase \u2192 print the first 3 letters\n\u2022 otherwise \u2192 print the word in uppercase",
+sample:"Enter a word: tesT\ntes",inputs:["tesT"],expected:"tes",
+hint:"word[-1].isupper() checks the last letter. word[:3] gives the first 3.",
+scaffold:'word = input("Enter a word: ")\nif word[______].isupper():\n    print(word[:______])\nelse:\n    print(word.______())',
+solution:'word = input("Enter a word: ")\nif word[-1].isupper():\n    print(word[:3])\nelse:\n    print(word.upper())'},
+{id:"HQ12",type:"write",marks:2,title:"Q12 \u2013 Tiny Word Rule",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word has 3 or fewer letters \u2192 print the word three times\n\u2022 otherwise \u2192 print the last 2 letters",
+sample:"Enter a word: go\ngogogo",inputs:["go"],expected:"gogogo",
+hint:"len(word) <= 3. word * 3 repeats it. word[-2:] gives the last two letters.",
+scaffold:'word = input("Enter a word: ")\nif len(word) ______ 3:\n    print(word * ______)\nelse:\n    print(word[______:])',
+solution:'word = input("Enter a word: ")\nif len(word) <= 3:\n    print(word * 3)\nelse:\n    print(word[-2:])'},
+{id:"HQ13",type:"write",marks:2,title:"Q13 \u2013 Half the Word",
+prompt:"Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the length is even \u2192 print the second half\n\u2022 otherwise \u2192 print the first half (not including the middle letter)",
+sample:"Enter a word: laptop\ntop",inputs:["laptop"],expected:"top",
+hint:"Second half: word[len(word)//2:]. First half: word[:len(word)//2].",
+scaffold:'word = input("Enter a word: ")\nhalf = len(word) // ______\nif len(word) % 2 == ______:\n    print(word[half:])\nelse:\n    print(word[:half])',
+solution:'word = input("Enter a word: ")\nhalf = len(word) // 2\nif len(word) % 2 == 0:\n    print(word[half:])\nelse:\n    print(word[:half])'},
+{id:"HQ14",type:"write",marks:2,title:'Q14 \u2013 Starts With "p"',
+prompt:'Write a Python program that:\n\u2022 asks the user to enter a word\n\u2022 if the word starts with "p" \u2192 print it in uppercase\n\u2022 otherwise \u2192 print the word reversed',
+sample:"Enter a word: python\nPYTHON",inputs:["python"],expected:"PYTHON",
+hint:'Use word[0] == "p" or word.startswith("p"). word.upper() for uppercase, word[::-1] for reversed.',
+scaffold:'word = input("Enter a word: ")\nif word[0] == ______:\n    print(word.______())\nelse:\n    print(word[______])',
+solution:'word = input("Enter a word: ")\nif word[0] == "p":\n    print(word.upper())\nelse:\n    print(word[::-1])'}
 ]}
 ]}
 };
 
 // ── STATE ──
 let done={};
-try{const s=localStorage.getItem('g7pp');if(s)done=JSON.parse(s)}catch(e){}
-function save(){try{localStorage.setItem('g7pp',JSON.stringify(done))}catch(e){}}
-function getAns(id){try{return localStorage.getItem('a_'+id)||''}catch(e){return''}}
-function setAns(id){const el=document.getElementById('a-'+id);if(el)try{localStorage.setItem('a_'+id,el.value)}catch(e){}}
+try{const s=localStorage.getItem('g7pp2');if(s)done=JSON.parse(s)}catch(e){}
+function save(){try{localStorage.setItem('g7pp2',JSON.stringify(done))}catch(e){}}
+function getAns(id){try{return localStorage.getItem('a2_'+id)||''}catch(e){return''}}
+function setAns(id){const el=document.getElementById('a-'+id);if(el)try{localStorage.setItem('a2_'+id,el.value)}catch(e){}}
 
-// ── SKULPT RUNNER ──
+// ── SKULPT ──
 function runPython(code,inputs){
-  return new Promise((resolve)=>{
-    if(typeof Sk==='undefined'){resolve({out:'Python engine not loaded. Please refresh the page.',err:''});return}
-    let output='';
-    const q=[...inputs];let qi=0;
-
+  return new Promise(function(resolve){
+    if(typeof Sk==='undefined'){resolve({out:'Python engine not loaded. Please refresh.',err:''});return}
+    var output='';var q=[].concat(inputs);var qi=0;
     Sk.configure({
       output:function(t){output+=t},
-      read:function(x){
-        if(Sk.builtinFiles===undefined||Sk.builtinFiles["files"][x]===undefined)
-          throw"File not found: '"+x+"'";
-        return Sk.builtinFiles["files"][x];
-      },
-      inputfun:function(prompt){
-        if(prompt)output+=prompt;
-        if(qi<q.length)return q[qi++];
-        return "";
-      },
-      inputfunTakesPrompt:true,
-      __future__:Sk.python3
+      read:function(x){if(Sk.builtinFiles===undefined||Sk.builtinFiles["files"][x]===undefined)throw"File not found: '"+x+"'";return Sk.builtinFiles["files"][x]},
+      inputfun:function(prompt){if(prompt)output+=prompt;if(qi<q.length)return q[qi++];return""},
+      inputfunTakesPrompt:true,__future__:Sk.python3
     });
-
-    Sk.misceval.asyncToPromise(function(){
-      return Sk.importMainWithBody("<stdin>",false,code,true);
-    }).then(function(){resolve({out:output,err:''})},
-    function(e){resolve({out:output,err:e.toString()})});
+    Sk.misceval.asyncToPromise(function(){return Sk.importMainWithBody("<stdin>",false,code,true)})
+    .then(function(){resolve({out:output,err:''})},function(e){resolve({out:output,err:e.toString()})});
   });
 }
 
-// ── SYNTAX HIGHLIGHT ──
+// ── SYNTAX ──
 function hl(code,blank){
-  let h=code.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-  if(blank){
-    const esc=blank.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-    h=h.replace(new RegExp(esc,'g'),'<span class="blank">'+blank+'</span>');
-  }
+  var h=code.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  if(blank){var esc=blank.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');h=h.replace(new RegExp(esc,'g'),'<span class="blank">'+blank+'</span>')}
   h=h.replace(/(\"[^\"]*\"|\'[^\']*\')/g,'<span class="s">$1</span>');
-  ['for','in','while','if','elif','else','def','return','import','from','and','or','not','True','False','None','break','continue','pass'].forEach(k=>{
-    h=h.replace(new RegExp('\\b('+k+')\\b','g'),'<span class="kw">$1</span>');
-  });
-  ['print','input','len','range','int','str','float','type','list','append','upper','lower','endswith','startswith','isupper'].forEach(f=>{
-    h=h.replace(new RegExp('\\b('+f+')\\b','g'),'<span class="fn">$1</span>');
-  });
+  ['for','in','while','if','elif','else','def','return','import','from','and','or','not','True','False','None','break','continue','pass'].forEach(function(k){h=h.replace(new RegExp('\\b('+k+')\\b','g'),'<span class="kw">$1</span>')});
+  ['print','input','len','range','int','str','float','type','list','append','upper','lower','endswith','startswith','isupper'].forEach(function(f){h=h.replace(new RegExp('\\b('+f+')\\b','g'),'<span class="fn">$1</span>')});
   h=h.replace(/\b(\d+)\b/g,'<span class="n">$1</span>');
   return h;
 }
 
 // ── RENDER ──
 function render(){
-  const app=document.getElementById('app');app.innerHTML='';
-  Object.entries(DATA).forEach(([pid,lesson])=>{
-    const div=document.createElement('div');
+  var app=document.getElementById('app');app.innerHTML='';
+  Object.entries(DATA).forEach(function(e){
+    var pid=e[0],lesson=e[1];
+    var div=document.createElement('div');
     div.className='page'+(pid==='lesson1'?' on':'');div.id=pid;
-    let h='';
-    lesson.sections.forEach(sec=>{
+    var h='';
+    lesson.sections.forEach(function(sec){
       h+='<div class="sec-head"><h2>'+sec.heading+'</h2></div>';
-      sec.questions.forEach(q=>{h+=renderQ(q)});
+      sec.questions.forEach(function(q){h+=renderQ(q)});
     });
-    h+='<div class="reflect"><h3>\u2705 Self-Reflection</h3>';
-    h+='<label style="color:var(--green)">WWW \u2013 Which concepts are you confident with? (While, FOR, Selection, String manipulation)</label>';
-    h+='<textarea class="inp" placeholder="I feel confident about..."></textarea>';
-    h+='<label style="color:var(--orange)">EBI \u2013 Which concepts do you need to improve?</label>';
-    h+='<textarea class="inp" placeholder="I need to improve on..."></textarea></div>';
     div.innerHTML=h;app.appendChild(div);
   });
   updateScore();
 }
 
 function renderQ(q){
-  const st=done[q.id]?'\u2705':'';
-  const cls=done[q.id]?' ok':'';
-  const pt='pill-'+q.type;
-  const lb=q.type.charAt(0).toUpperCase()+q.type.slice(1);
-  let body='';
+  var st=done[q.id]?'\u2705':'';
+  var cls=done[q.id]?' ok':'';
+  var pt='pill-'+q.type;
+  var lb=q.type.charAt(0).toUpperCase()+q.type.slice(1);
+  var body='';
 
   if(q.type==='predict'){
-    body='<div class="codeblk">'+hl(q.code)+'</div>';
-    body+='<div class="lbl">Your predicted output:</div>';
-    body+='<textarea class="inp" id="a-'+q.id+'" rows="3" placeholder="Type what you think prints...">'+getAns(q.id)+'</textarea>';
-    body+='<div class="btns"><button class="b b-chk" onclick="checkPredict(\''+q.id+'\')">\u2713 Check</button>';
-    body+='<button class="b b-run" onclick="runPredict(\''+q.id+'\')">\u25B6 Run to Verify</button>';
-    body+='<button class="b b-hint" onclick="toggleHint(\''+q.id+'\')">\u{1F4A1} Hint</button></div>';
-    body+='<div class="hintbox" id="h-'+q.id+'">'+q.hint+'</div>';
-    body+='<div class="lbl" id="ol-'+q.id+'" style="display:none">Actual output:</div>';
-    body+='<div class="out" id="o-'+q.id+'" style="display:none"></div>';
-    body+='<div class="fb" id="f-'+q.id+'"></div>';
+    body='<div class="codeblk">'+hl(q.code)+'</div>'
+    +'<div class="lbl">Your predicted output:</div>'
+    +'<textarea class="inp" id="a-'+q.id+'" rows="3" placeholder="Type what you think prints...">'+getAns(q.id)+'</textarea>'
+    +'<div class="btns">'
+    +'<button class="b b-chk" onclick="checkPredict(\''+q.id+'\')">\u2713 Check</button>'
+    +'<button class="b b-run" onclick="runPredict(\''+q.id+'\')">\u25B6 Run to Verify</button>'
+    +'<button class="b b-hint" onclick="tog(\'h-'+q.id+'\')">\u{1F4A1} Hint</button></div>'
+    +'<div class="hintbox" id="h-'+q.id+'">'+q.hint+'</div>'
+    +'<div class="lbl" id="ol-'+q.id+'" style="display:none">Actual output:</div>'
+    +'<div class="out" id="o-'+q.id+'" style="display:none"></div>'
+    +'<div class="fb" id="f-'+q.id+'"></div>';
   }
   else if(q.type==='complete'){
-    body='<p class="desc">'+q.prompt+'</p>';
-    body+='<div class="codeblk">'+hl(q.code,q.blank)+'</div>';
-    body+='<div class="lbl">Fill in the blank ('+q.blank+'):</div>';
-    body+='<input class="inp" id="a-'+q.id+'" placeholder="Type the missing code..." value="'+getAns(q.id)+'">';
-    body+='<div class="btns"><button class="b b-chk" onclick="checkComplete(\''+q.id+'\')">\u2713 Check</button>';
-    body+='<button class="b b-hint" onclick="toggleHint(\''+q.id+'\')">\u{1F4A1} Hint</button></div>';
-    body+='<div class="hintbox" id="h-'+q.id+'">'+q.hint+'</div>';
-    body+='<div class="fb" id="f-'+q.id+'"></div>';
+    body='<p class="desc">'+q.prompt+'</p>'
+    +'<div class="codeblk">'+hl(q.code,q.blank)+'</div>'
+    +'<div class="lbl">Fill in the blank ('+q.blank+'):</div>'
+    +'<input class="inp" id="a-'+q.id+'" placeholder="Type the missing code..." value="'+getAns(q.id)+'">'
+    +'<div class="btns">'
+    +'<button class="b b-chk" onclick="checkComplete(\''+q.id+'\')">\u2713 Check</button>'
+    +'<button class="b b-hint" onclick="tog(\'h-'+q.id+'\')">\u{1F4A1} Hint</button>'
+    +'<button class="b b-ans" onclick="tog(\'sa-'+q.id+'\')">\u{1F440} Show Answer</button></div>'
+    +'<div class="hintbox" id="h-'+q.id+'">'+q.hint+'</div>'
+    +'<div class="answerbox" id="sa-'+q.id+'"><div class="lbl">Answer</div><div class="codeblk">'+q.answer+'</div></div>'
+    +'<div class="fb" id="f-'+q.id+'"></div>';
   }
   else if(q.type==='modify'){
-    body='<p class="desc" style="white-space:pre-line">'+q.prompt+'</p>';
-    body+='<div class="lbl">Original code:</div><div class="codeblk">'+hl(q.orig)+'</div>';
-    body+='<div class="lbl">Your modified code:</div>';
-    body+='<textarea class="inp" id="a-'+q.id+'" rows="6" placeholder="Write your modified code...">'+(getAns(q.id)||q.orig)+'</textarea>';
-    if(q.expected)body+='<div class="lbl">Expected output:</div><div class="sample">'+q.expected+'</div>';
-    body+='<div class="btns"><button class="b b-run" onclick="runCode(\''+q.id+'\')">\u25B6 Run</button>';
-    if(q.expected)body+='<button class="b b-chk" onclick="checkOutput(\''+q.id+'\')">\u2713 Check Output</button>';
-    body+='<button class="b b-hint" onclick="toggleHint(\''+q.id+'\')">\u{1F4A1} Hint</button>';
-    body+='<button class="b b-rst" onclick="resetQ(\''+q.id+'\')">\u21BA Reset</button></div>';
-    body+='<div class="hintbox" id="h-'+q.id+'">'+q.hint+'</div>';
-    body+='<div class="lbl">Output:</div><div class="out" id="o-'+q.id+'"></div>';
-    body+='<div class="fb" id="f-'+q.id+'"></div>';
+    body='<p class="desc" style="white-space:pre-line">'+q.prompt+'</p>'
+    +'<div class="lbl">Original code:</div><div class="codeblk">'+hl(q.orig)+'</div>'
+    +'<div class="lbl">Your modified code:</div>'
+    +'<textarea class="inp" id="a-'+q.id+'" rows="6" placeholder="Write your modified code...">'+(getAns(q.id)||q.orig)+'</textarea>'
+    +(q.expected?'<div class="lbl">Expected output:</div><div class="sample">'+q.expected+'</div>':'')
+    +'<div class="btns">'
+    +'<button class="b b-run" onclick="runCode(\''+q.id+'\')">\u25B6 Run</button>'
+    +(q.expected?'<button class="b b-chk" onclick="checkOutput(\''+q.id+'\')">\u2713 Check Output</button>':'')
+    +'<button class="b b-hint" onclick="tog(\'h-'+q.id+'\')">\u{1F4A1} Hint</button>'
+    +(q.scaffold?'<button class="b b-scaffold" onclick="tog(\'sc-'+q.id+'\')">\u{1F9E9} Scaffold</button>':'')
+    +'<button class="b b-ans" onclick="tog(\'sa-'+q.id+'\')">\u{1F440} Show Answer</button>'
+    +'<button class="b b-rst" onclick="resetQ(\''+q.id+'\')">\u21BA Reset</button></div>'
+    +'<div class="hintbox" id="h-'+q.id+'">'+q.hint+'</div>'
+    +(q.scaffold?'<div class="scaffoldbox" id="sc-'+q.id+'"><div class="lbl">\u{1F9E9} Fill in the blanks:</div><div class="codeblk">'+hl(q.scaffold,'______')+'</div></div>':'')
+    +'<div class="answerbox" id="sa-'+q.id+'"><div class="lbl">\u2705 Solution</div><div class="codeblk">'+hl(q.solution)+'</div></div>'
+    +'<div class="lbl">Output:</div><div class="out" id="o-'+q.id+'"></div>'
+    +'<div class="fb" id="f-'+q.id+'"></div>';
   }
   else if(q.type==='write'){
-    body='<p class="desc" style="white-space:pre-line">'+q.prompt+'</p>';
-    body+='<div class="lbl">Sample run:</div><div class="sample">'+q.sample+'</div>';
-    if(q.inputs&&q.inputs.length){
-      body+='<div class="test-inputs"><label>\u2328\uFE0F Test inputs (fed to input() calls)</label>';
-      body+='<input id="ti-'+q.id+'" value="'+q.inputs.join(', ')+'">';
-      body+='<div class="tip">Comma-separated values. Change to test different scenarios.</div></div>';
-    }
-    body+='<div class="lbl">Your code:</div>';
-    body+='<textarea class="inp" id="a-'+q.id+'" rows="8" placeholder="Write your Python code here...">'+getAns(q.id)+'</textarea>';
-    body+='<div class="btns"><button class="b b-run" onclick="runCode(\''+q.id+'\')">\u25B6 Run</button>';
-    body+='<button class="b b-chk" onclick="checkOutput(\''+q.id+'\')">\u2713 Check Output</button>';
-    body+='<button class="b b-hint" onclick="toggleHint(\''+q.id+'\')">\u{1F4A1} Hint</button>';
-    body+='<button class="b b-rst" onclick="resetQ(\''+q.id+'\')">\u21BA Reset</button></div>';
-    body+='<div class="hintbox" id="h-'+q.id+'">'+q.hint+'</div>';
-    body+='<div class="lbl">Output:</div><div class="out" id="o-'+q.id+'"></div>';
-    body+='<div class="fb" id="f-'+q.id+'"></div>';
+    body='<p class="desc" style="white-space:pre-line">'+q.prompt+'</p>'
+    +'<div class="lbl">Sample run:</div><div class="sample">'+q.sample+'</div>'
+    +(q.inputs&&q.inputs.length?'<div class="test-inputs"><label>\u2328\uFE0F Test inputs (fed to input() calls)</label><input id="ti-'+q.id+'" value="'+q.inputs.join(', ')+'"><div class="tip">Comma-separated. Change to test different scenarios.</div></div>':'')
+    +'<div class="lbl">Your code:</div>'
+    +'<textarea class="inp" id="a-'+q.id+'" rows="8" placeholder="Write your Python code here...">'+getAns(q.id)+'</textarea>'
+    +'<div class="btns">'
+    +'<button class="b b-run" onclick="runCode(\''+q.id+'\')">\u25B6 Run</button>'
+    +'<button class="b b-chk" onclick="checkOutput(\''+q.id+'\')">\u2713 Check Output</button>'
+    +'<button class="b b-hint" onclick="tog(\'h-'+q.id+'\')">\u{1F4A1} Hint</button>'
+    +(q.scaffold?'<button class="b b-scaffold" onclick="tog(\'sc-'+q.id+'\')">\u{1F9E9} Scaffold</button>':'')
+    +'<button class="b b-ans" onclick="tog(\'sa-'+q.id+'\')">\u{1F440} Show Answer</button>'
+    +'<button class="b b-rst" onclick="resetQ(\''+q.id+'\')">\u21BA Reset</button></div>'
+    +'<div class="hintbox" id="h-'+q.id+'">'+q.hint+'</div>'
+    +(q.scaffold?'<div class="scaffoldbox" id="sc-'+q.id+'"><div class="lbl">\u{1F9E9} Fill in the blanks:</div><div class="codeblk">'+hl(q.scaffold,'______')+'</div></div>':'')
+    +'<div class="answerbox" id="sa-'+q.id+'"><div class="lbl">\u2705 Solution</div><div class="codeblk">'+hl(q.solution)+'</div></div>'
+    +'<div class="lbl">Output:</div><div class="out" id="o-'+q.id+'"></div>'
+    +'<div class="fb" id="f-'+q.id+'"></div>';
   }
   else if(q.type==='explain'){
-    body='<div class="codeblk">'+hl(q.code)+'</div>';
-    body+='<div class="lbl">Your explanation:</div>';
-    body+='<textarea class="inp" id="a-'+q.id+'" rows="3" placeholder="Explain what this code does...">'+getAns(q.id)+'</textarea>';
-    body+='<div class="btns"><button class="b b-chk" onclick="showModel(\''+q.id+'\')">\u2713 See Sample Answer</button>';
-    body+='<button class="b b-hint" onclick="toggleHint(\''+q.id+'\')">\u{1F4A1} Hint</button></div>';
-    body+='<div class="hintbox" id="h-'+q.id+'">'+q.hint+'</div>';
-    body+='<div class="lbl" id="ol-'+q.id+'" style="display:none">Sample answer:</div>';
-    body+='<div class="out" id="o-'+q.id+'" style="display:none"></div>';
-    body+='<div class="fb" id="f-'+q.id+'"></div>';
+    body='<div class="codeblk">'+hl(q.code)+'</div>'
+    +'<div class="lbl">Your explanation:</div>'
+    +'<textarea class="inp" id="a-'+q.id+'" rows="3" placeholder="Explain what this code does...">'+getAns(q.id)+'</textarea>'
+    +'<div class="btns">'
+    +'<button class="b b-chk" onclick="showModel(\''+q.id+'\')">\u2713 See Sample Answer</button>'
+    +'<button class="b b-hint" onclick="tog(\'h-'+q.id+'\')">\u{1F4A1} Hint</button></div>'
+    +'<div class="hintbox" id="h-'+q.id+'">'+q.hint+'</div>'
+    +'<div class="answerbox" id="sa-'+q.id+'"><div class="lbl">\u2705 Sample Answer</div><div style="padding:8px 0;font-size:13px;color:var(--text)">'+q.model+'</div></div>'
+    +'<div class="fb" id="f-'+q.id+'"></div>';
   }
 
-  return '<div class="qc'+cls+'" id="c-'+q.id+'">'
-    +'<div class="qc-top" onclick="toggle(\''+q.id+'\')">'
+  return '<div class="qc'+cls+'" id="c-'+q.id+'"><div class="qc-top" onclick="toggle(\''+q.id+'\')">'
     +'<span class="pill '+pt+'">'+lb+'</span>'
     +'<span class="qc-title">'+q.title+'</span>'
     +'<span class="qc-marks">['+q.marks+' mark'+(q.marks>1?'s':'')+']</span>'
@@ -607,84 +581,60 @@ function renderQ(q){
 
 // ── INTERACTIONS ──
 function toggle(id){document.getElementById('c-'+id).classList.toggle('open');setAns(id)}
-function toggleHint(id){document.getElementById('h-'+id).classList.toggle('show')}
-
-function findQ(id){
-  for(const l of Object.values(DATA))for(const s of l.sections)for(const q of s.questions)if(q.id===id)return q;
-  return null;
-}
+function tog(elid){document.getElementById(elid).classList.toggle('show')}
+function findQ(id){for(var l of Object.values(DATA))for(var s of l.sections)for(var q of s.questions)if(q.id===id)return q;return null}
 function norm(s){return s.replace(/\s+/g,' ').trim().toLowerCase()}
-function totalQ(){let c=0;for(const l of Object.values(DATA))for(const s of l.sections)c+=s.questions.length;return c}
-function updateScore(){
-  const t=totalQ(),d=Object.keys(done).length,p=t?Math.round(d/t*100):0;
-  document.getElementById('sf').style.width=p+'%';
-  document.getElementById('sl').textContent=d+' / '+t;
-}
+function totalQ(){var c=0;for(var l of Object.values(DATA))for(var s of l.sections)c+=s.questions.length;return c}
+function updateScore(){var t=totalQ(),d=Object.keys(done).length,p=t?Math.round(d/t*100):0;document.getElementById('sf').style.width=p+'%';document.getElementById('sl').textContent=d+' / '+t}
 function showFb(id,ok,msg){
-  const el=document.getElementById('f-'+id);
-  el.className='fb show '+(ok?'pass':'fail');
-  el.innerHTML=(ok?'\u2705':'\u274C')+' '+msg;
-  const card=document.getElementById('c-'+id);
-  card.classList.remove('ok','no');card.classList.add(ok?'ok':'no');
-  if(ok){done[id]=true;card.querySelector('.qc-icon').textContent='\u2705'}
-  save();updateScore();
+  var el=document.getElementById('f-'+id);el.className='fb show '+(ok?'pass':'fail');el.innerHTML=(ok?'\u2705':'\u274C')+' '+msg;
+  var card=document.getElementById('c-'+id);card.classList.remove('ok','no');card.classList.add(ok?'ok':'no');
+  if(ok){done[id]=true;card.querySelector('.qc-icon').textContent='\u2705'}save();updateScore();
 }
 
 function checkPredict(id){
-  setAns(id);const q=findQ(id),v=document.getElementById('a-'+id).value.trim();
+  setAns(id);var q=findQ(id),v=document.getElementById('a-'+id).value.trim();
   if(!v)return showFb(id,false,'Type your prediction first!');
   norm(v)===norm(q.answer)?showFb(id,true,'Correct! Great prediction.'):showFb(id,false,'Not quite. Try running the code to verify.');
 }
-
 async function runPredict(id){
-  setAns(id);const q=findQ(id);
-  const oE=document.getElementById('o-'+id),lE=document.getElementById('ol-'+id);
+  setAns(id);var q=findQ(id);
+  var oE=document.getElementById('o-'+id),lE=document.getElementById('ol-'+id);
   oE.style.display='block';lE.style.display='block';oE.textContent='Running...';
-  const r=await runPython(q.code,[]);
-  oE.textContent=cleanOut(r.out)||(r.err?'Error: '+r.err:'(no output)');
+  var r=await runPython(q.code,[]);oE.textContent=cleanOut(r.out)||(r.err?'Error: '+r.err:'(no output)');
 }
-
 function checkComplete(id){
-  setAns(id);const q=findQ(id),v=document.getElementById('a-'+id).value.trim();
+  setAns(id);var q=findQ(id),v=document.getElementById('a-'+id).value.trim();
   if(!v)return showFb(id,false,'Fill in the blank first!');
-  const all=[q.answer,...(q.alt||[])];
-  all.some(a=>norm(v)===norm(a))?showFb(id,true,'Correct! Well done.'):showFb(id,false,'Not quite. Check the hint for guidance.');
+  var all=[q.answer].concat(q.alt||[]);
+  all.some(function(a){return norm(v)===norm(a)})?showFb(id,true,'Correct! Well done.'):showFb(id,false,'Not quite. Check the hint or show the answer.');
 }
-
 async function runCode(id){
-  setAns(id);const code=document.getElementById('a-'+id).value;
-  const oE=document.getElementById('o-'+id);oE.textContent='Running...';
-  let inputs=[];
-  const tiE=document.getElementById('ti-'+id);
-  if(tiE)inputs=tiE.value.split(',').map(s=>s.trim());
-  const r=await runPython(code,inputs);
-  let txt=cleanOut(r.out);
+  setAns(id);var code=document.getElementById('a-'+id).value;
+  var oE=document.getElementById('o-'+id);oE.textContent='Running...';
+  var inputs=[];var tiE=document.getElementById('ti-'+id);
+  if(tiE)inputs=tiE.value.split(',').map(function(s){return s.trim()});
+  var r=await runPython(code,inputs);var txt=cleanOut(r.out);
   if(r.err)txt+=(txt?'\n':'')+'\u26A0\uFE0F '+r.err;
   oE.textContent=txt||'(no output)';
 }
-
 async function checkOutput(id){
-  setAns(id);const q=findQ(id),code=document.getElementById('a-'+id).value;
-  const oE=document.getElementById('o-'+id);oE.textContent='Running...';
-  let inputs=[];
-  const tiE=document.getElementById('ti-'+id);
-  if(tiE)inputs=tiE.value.split(',').map(s=>s.trim());
-  const r=await runPython(code,inputs);
-  let txt=cleanOut(r.out);
+  setAns(id);var q=findQ(id),code=document.getElementById('a-'+id).value;
+  var oE=document.getElementById('o-'+id);oE.textContent='Running...';
+  var inputs=[];var tiE=document.getElementById('ti-'+id);
+  if(tiE)inputs=tiE.value.split(',').map(function(s){return s.trim()});
+  var r=await runPython(code,inputs);var txt=cleanOut(r.out);
   if(r.err){oE.textContent=txt+(txt?'\n':'')+'\u26A0\uFE0F '+r.err;showFb(id,false,'Your code has an error. Check the output.');return}
   oE.textContent=txt||'(no output)';
-  const actual=extractOutput(txt,inputs),expected=(q.expected||'').trim();
+  var actual=extractOutput(txt,inputs),expected=(q.expected||'').trim();
   norm(actual)===norm(expected)?showFb(id,true,'Output matches! Well done! \u{1F389}'):showFb(id,false,'Output doesn\'t match expected. Keep trying!');
 }
-
 function cleanOut(s){return s.replace(/\n$/,'')}
-
 function extractOutput(fullOutput,inputs){
-  let lines=fullOutput.split('\n'),result=[],ii=0;
-  for(let line of lines){
-    let stripped=false;
-    if(ii<inputs.length){
-      const inp=inputs[ii];
+  var lines=fullOutput.split('\n'),result=[],ii=0;
+  for(var k=0;k<lines.length;k++){
+    var line=lines[k],stripped=false;
+    if(ii<inputs.length){var inp=inputs[ii];
       if(line.endsWith(': '+inp)||line.endsWith(':'+inp)||line.endsWith('? '+inp)){ii++;stripped=true}
       else if(line.trim()===inp&&ii===0){ii++;stripped=true}
     }
@@ -692,17 +642,14 @@ function extractOutput(fullOutput,inputs){
   }
   return result.join('\n').trim();
 }
-
 function showModel(id){
-  setAns(id);const q=findQ(id);
-  const oE=document.getElementById('o-'+id),lE=document.getElementById('ol-'+id);
-  oE.style.display='block';lE.style.display='block';oE.textContent=q.model;
-  const v=document.getElementById('a-'+id).value.trim();
-  if(v.length>10)showFb(id,true,'Good effort! Compare your explanation with the sample above.');
+  setAns(id);var q=findQ(id);
+  document.getElementById('sa-'+id).classList.add('show');
+  var v=document.getElementById('a-'+id).value.trim();
+  if(v.length>10)showFb(id,true,'Good effort! Compare your explanation with the sample.');
 }
-
 function resetQ(id){
-  const q=findQ(id),el=document.getElementById('a-'+id);
+  var q=findQ(id),el=document.getElementById('a-'+id);
   el.value=q.orig||'';document.getElementById('o-'+id).textContent='';
   document.getElementById('f-'+id).className='fb';
   document.getElementById('c-'+id).classList.remove('ok','no');
@@ -717,14 +664,9 @@ document.getElementById('tabs').addEventListener('click',function(e){
   document.getElementById(e.target.dataset.p).classList.add('on');
   window.scrollTo({top:0,behavior:'smooth'});
 });
-
 document.addEventListener('input',function(e){
-  if(e.target.classList.contains('inp')){
-    const id=(e.target.id||'').replace('a-','');
-    if(id)setAns(id);
-  }
+  if(e.target.classList.contains('inp')){var id=(e.target.id||'').replace('a-','');if(id)setAns(id)}
 });
-
 render();
 </script>
 </body>
